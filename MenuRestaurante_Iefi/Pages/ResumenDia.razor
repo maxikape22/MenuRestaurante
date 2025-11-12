@@ -1,0 +1,46 @@
+﻿@page "/resumen"
+@inject MenuRestaurante_Iefi.Services.VentaService VentaService
+@inject IJSRuntime JSRuntime
+@using System.Globalization
+
+
+<h1 class="text-center mb-4">📊 Resumen del Día</h1>
+
+<div class="card shadow p-4 text-center">
+    <p class="fs-5">💵 Ventas Totales: <strong>@VentaService.ObtenerTotalVentas().ToString("C", culture)</strong></p>
+    <p class="fs-5">🧾 Impuesto (18%): <strong>@VentaService.CalcularImpuesto().ToString("C", culture)</strong></p>
+    <p class="fs-5">💰 Total Neto: <strong>@VentaService.CalcularTotalNeto().ToString("C", culture)</strong></p>
+    <p class="fs-6 text-muted">Fecha: @DateTime.Now.ToShortDateString()</p>
+
+    <button class="btn btn-success mt-3" @onclick="ImprimirResumenAsync">🖨️ Imprimir Resumen</button>
+</div>
+
+@if (VentaService.ObtenerVentas().Count > 0)
+{
+    <table class="table table-striped mt-4">
+        <thead>
+            <tr>
+                <th>Hora</th>
+                <th>Importe</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var venta in VentaService.ObtenerVentas())
+            {
+                <tr>
+                    <td>@venta.Fecha.ToString("HH:mm:ss")</td>
+                    <td>@venta.Monto.ToString("C", culture)</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+@code {
+    CultureInfo culture = new CultureInfo("es-AR");
+
+    private async Task ImprimirResumenAsync()
+    {
+        await JSRuntime.InvokeVoidAsync("print");
+    }
+}

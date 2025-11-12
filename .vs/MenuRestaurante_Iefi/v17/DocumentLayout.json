@@ -1,0 +1,230 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Maxx\\source\\repos\\MenuRestaurante_Iefi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{576788DF-B7AB-4A3D-B735-67C78B88B673}|MenuRestaurante_Iefi\\MenuRestaurante_Iefi.csproj|c:\\users\\maxx\\source\\repos\\menurestaurante_iefi\\menurestaurante_iefi\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{576788DF-B7AB-4A3D-B735-67C78B88B673}|MenuRestaurante_Iefi\\MenuRestaurante_Iefi.csproj|solutionrelative:menurestaurante_iefi\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{576788DF-B7AB-4A3D-B735-67C78B88B673}|MenuRestaurante_Iefi\\MenuRestaurante_Iefi.csproj|c:\\users\\maxx\\source\\repos\\menurestaurante_iefi\\menurestaurante_iefi\\wwwroot\\css\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{576788DF-B7AB-4A3D-B735-67C78B88B673}|MenuRestaurante_Iefi\\MenuRestaurante_Iefi.csproj|solutionrelative:menurestaurante_iefi\\wwwroot\\css\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{576788DF-B7AB-4A3D-B735-67C78B88B673}|MenuRestaurante_Iefi\\MenuRestaurante_Iefi.csproj|c:\\users\\maxx\\source\\repos\\menurestaurante_iefi\\menurestaurante_iefi\\pages\\resumendia.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{576788DF-B7AB-4A3D-B735-67C78B88B673}|MenuRestaurante_Iefi\\MenuRestaurante_Iefi.csproj|solutionrelative:menurestaurante_iefi\\pages\\resumendia.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{576788DF-B7AB-4A3D-B735-67C78B88B673}|MenuRestaurante_Iefi\\MenuRestaurante_Iefi.csproj|c:\\users\\maxx\\source\\repos\\menurestaurante_iefi\\menurestaurante_iefi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{576788DF-B7AB-4A3D-B735-67C78B88B673}|MenuRestaurante_Iefi\\MenuRestaurante_Iefi.csproj|solutionrelative:menurestaurante_iefi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{576788DF-B7AB-4A3D-B735-67C78B88B673}|MenuRestaurante_Iefi\\MenuRestaurante_Iefi.csproj|c:\\users\\maxx\\source\\repos\\menurestaurante_iefi\\menurestaurante_iefi\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{576788DF-B7AB-4A3D-B735-67C78B88B673}|MenuRestaurante_Iefi\\MenuRestaurante_Iefi.csproj|solutionrelative:menurestaurante_iefi\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{576788DF-B7AB-4A3D-B735-67C78B88B673}|MenuRestaurante_Iefi\\MenuRestaurante_Iefi.csproj|c:\\users\\maxx\\source\\repos\\menurestaurante_iefi\\menurestaurante_iefi\\services\\ventaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{576788DF-B7AB-4A3D-B735-67C78B88B673}|MenuRestaurante_Iefi\\MenuRestaurante_Iefi.csproj|solutionrelative:menurestaurante_iefi\\services\\ventaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{576788DF-B7AB-4A3D-B735-67C78B88B673}|MenuRestaurante_Iefi\\MenuRestaurante_Iefi.csproj|c:\\users\\maxx\\source\\repos\\menurestaurante_iefi\\menurestaurante_iefi\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{576788DF-B7AB-4A3D-B735-67C78B88B673}|MenuRestaurante_Iefi\\MenuRestaurante_Iefi.csproj|solutionrelative:menurestaurante_iefi\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{576788DF-B7AB-4A3D-B735-67C78B88B673}|MenuRestaurante_Iefi\\MenuRestaurante_Iefi.csproj|c:\\users\\maxx\\source\\repos\\menurestaurante_iefi\\menurestaurante_iefi\\menurestaurante_iefi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{576788DF-B7AB-4A3D-B735-67C78B88B673}|MenuRestaurante_Iefi\\MenuRestaurante_Iefi.csproj|solutionrelative:menurestaurante_iefi\\menurestaurante_iefi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{576788DF-B7AB-4A3D-B735-67C78B88B673}|MenuRestaurante_Iefi\\MenuRestaurante_Iefi.csproj|c:\\users\\maxx\\source\\repos\\menurestaurante_iefi\\menurestaurante_iefi\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{576788DF-B7AB-4A3D-B735-67C78B88B673}|MenuRestaurante_Iefi\\MenuRestaurante_Iefi.csproj|solutionrelative:menurestaurante_iefi\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{576788DF-B7AB-4A3D-B735-67C78B88B673}|MenuRestaurante_Iefi\\MenuRestaurante_Iefi.csproj|c:\\users\\maxx\\source\\repos\\menurestaurante_iefi\\menurestaurante_iefi\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{576788DF-B7AB-4A3D-B735-67C78B88B673}|MenuRestaurante_Iefi\\MenuRestaurante_Iefi.csproj|solutionrelative:menurestaurante_iefi\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{576788DF-B7AB-4A3D-B735-67C78B88B673}|MenuRestaurante_Iefi\\MenuRestaurante_Iefi.csproj|c:\\users\\maxx\\source\\repos\\menurestaurante_iefi\\menurestaurante_iefi\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{576788DF-B7AB-4A3D-B735-67C78B88B673}|MenuRestaurante_Iefi\\MenuRestaurante_Iefi.csproj|solutionrelative:menurestaurante_iefi\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{576788DF-B7AB-4A3D-B735-67C78B88B673}|MenuRestaurante_Iefi\\MenuRestaurante_Iefi.csproj|c:\\users\\maxx\\source\\repos\\menurestaurante_iefi\\menurestaurante_iefi\\wwwroot\\js\\blazorhelpers.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{576788DF-B7AB-4A3D-B735-67C78B88B673}|MenuRestaurante_Iefi\\MenuRestaurante_Iefi.csproj|solutionrelative:menurestaurante_iefi\\wwwroot\\js\\blazorhelpers.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ResumenDia.razor",
+              "DocumentMoniker": "C:\\Users\\Maxx\\source\\repos\\MenuRestaurante_Iefi\\MenuRestaurante_Iefi\\Pages\\ResumenDia.razor",
+              "RelativeDocumentMoniker": "MenuRestaurante_Iefi\\Pages\\ResumenDia.razor",
+              "ToolTip": "C:\\Users\\Maxx\\source\\repos\\MenuRestaurante_Iefi\\MenuRestaurante_Iefi\\Pages\\ResumenDia.razor",
+              "RelativeToolTip": "MenuRestaurante_Iefi\\Pages\\ResumenDia.razor",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAkAAABnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-12T14:46:50.729Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Home.razor",
+              "DocumentMoniker": "C:\\Users\\Maxx\\source\\repos\\MenuRestaurante_Iefi\\MenuRestaurante_Iefi\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "MenuRestaurante_Iefi\\Pages\\Home.razor",
+              "ToolTip": "C:\\Users\\Maxx\\source\\repos\\MenuRestaurante_Iefi\\MenuRestaurante_Iefi\\Pages\\Home.razor",
+              "RelativeToolTip": "MenuRestaurante_Iefi\\Pages\\Home.razor",
+              "ViewState": "AgIAAKEAAAAAAAAAAAAswLAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-12T13:45:52.117Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "C:\\Users\\Maxx\\source\\repos\\MenuRestaurante_Iefi\\MenuRestaurante_Iefi\\Layout\\MainLayout.razor",
+              "RelativeDocumentMoniker": "MenuRestaurante_Iefi\\Layout\\MainLayout.razor",
+              "ToolTip": "C:\\Users\\Maxx\\source\\repos\\MenuRestaurante_Iefi\\MenuRestaurante_Iefi\\Layout\\MainLayout.razor",
+              "RelativeToolTip": "MenuRestaurante_Iefi\\Layout\\MainLayout.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-12T17:17:58.54Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\Users\\Maxx\\source\\repos\\MenuRestaurante_Iefi\\MenuRestaurante_Iefi\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "MenuRestaurante_Iefi\\Layout\\NavMenu.razor",
+              "ToolTip": "C:\\Users\\Maxx\\source\\repos\\MenuRestaurante_Iefi\\MenuRestaurante_Iefi\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "MenuRestaurante_Iefi\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-12T14:55:03.895Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "VentaService.cs",
+              "DocumentMoniker": "C:\\Users\\Maxx\\source\\repos\\MenuRestaurante_Iefi\\MenuRestaurante_Iefi\\Services\\VentaService.cs",
+              "RelativeDocumentMoniker": "MenuRestaurante_Iefi\\Services\\VentaService.cs",
+              "ToolTip": "C:\\Users\\Maxx\\source\\repos\\MenuRestaurante_Iefi\\MenuRestaurante_Iefi\\Services\\VentaService.cs",
+              "RelativeToolTip": "MenuRestaurante_Iefi\\Services\\VentaService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T14:50:39.725Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MenuRestaurante_Iefi",
+              "DocumentMoniker": "C:\\Users\\Maxx\\source\\repos\\MenuRestaurante_Iefi\\MenuRestaurante_Iefi\\MenuRestaurante_Iefi.csproj",
+              "RelativeDocumentMoniker": "MenuRestaurante_Iefi\\MenuRestaurante_Iefi.csproj",
+              "ToolTip": "C:\\Users\\Maxx\\source\\repos\\MenuRestaurante_Iefi\\MenuRestaurante_Iefi\\MenuRestaurante_Iefi.csproj",
+              "RelativeToolTip": "MenuRestaurante_Iefi\\MenuRestaurante_Iefi.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-12T14:49:11.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "app.css",
+              "DocumentMoniker": "C:\\Users\\Maxx\\source\\repos\\MenuRestaurante_Iefi\\MenuRestaurante_Iefi\\wwwroot\\css\\app.css",
+              "RelativeDocumentMoniker": "MenuRestaurante_Iefi\\wwwroot\\css\\app.css",
+              "ToolTip": "C:\\Users\\Maxx\\source\\repos\\MenuRestaurante_Iefi\\MenuRestaurante_Iefi\\wwwroot\\css\\app.css",
+              "RelativeToolTip": "MenuRestaurante_Iefi\\wwwroot\\css\\app.css",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAuwI4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-12T14:32:33.698Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "C:\\Users\\Maxx\\source\\repos\\MenuRestaurante_Iefi\\MenuRestaurante_Iefi\\_Imports.razor",
+              "RelativeDocumentMoniker": "MenuRestaurante_Iefi\\_Imports.razor",
+              "ToolTip": "C:\\Users\\Maxx\\source\\repos\\MenuRestaurante_Iefi\\MenuRestaurante_Iefi\\_Imports.razor",
+              "RelativeToolTip": "MenuRestaurante_Iefi\\_Imports.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-12T14:29:42.468Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "blazorHelpers.js",
+              "DocumentMoniker": "C:\\Users\\Maxx\\source\\repos\\MenuRestaurante_Iefi\\MenuRestaurante_Iefi\\wwwroot\\js\\blazorHelpers.js",
+              "RelativeDocumentMoniker": "MenuRestaurante_Iefi\\wwwroot\\js\\blazorHelpers.js",
+              "ToolTip": "C:\\Users\\Maxx\\source\\repos\\MenuRestaurante_Iefi\\MenuRestaurante_Iefi\\wwwroot\\js\\blazorHelpers.js",
+              "RelativeToolTip": "MenuRestaurante_Iefi\\wwwroot\\js\\blazorHelpers.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-11-12T14:01:31.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "index.html",
+              "DocumentMoniker": "C:\\Users\\Maxx\\source\\repos\\MenuRestaurante_Iefi\\MenuRestaurante_Iefi\\wwwroot\\index.html",
+              "RelativeDocumentMoniker": "MenuRestaurante_Iefi\\wwwroot\\index.html",
+              "ToolTip": "C:\\Users\\Maxx\\source\\repos\\MenuRestaurante_Iefi\\MenuRestaurante_Iefi\\wwwroot\\index.html",
+              "RelativeToolTip": "MenuRestaurante_Iefi\\wwwroot\\index.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-11-12T13:57:50.415Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "App.razor",
+              "DocumentMoniker": "C:\\Users\\Maxx\\source\\repos\\MenuRestaurante_Iefi\\MenuRestaurante_Iefi\\App.razor",
+              "RelativeDocumentMoniker": "MenuRestaurante_Iefi\\App.razor",
+              "ToolTip": "C:\\Users\\Maxx\\source\\repos\\MenuRestaurante_Iefi\\MenuRestaurante_Iefi\\App.razor",
+              "RelativeToolTip": "MenuRestaurante_Iefi\\App.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-12T13:53:08.81Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Maxx\\source\\repos\\MenuRestaurante_Iefi\\MenuRestaurante_Iefi\\Program.cs",
+              "RelativeDocumentMoniker": "MenuRestaurante_Iefi\\Program.cs",
+              "ToolTip": "C:\\Users\\Maxx\\source\\repos\\MenuRestaurante_Iefi\\MenuRestaurante_Iefi\\Program.cs",
+              "RelativeToolTip": "MenuRestaurante_Iefi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T13:43:34.991Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
